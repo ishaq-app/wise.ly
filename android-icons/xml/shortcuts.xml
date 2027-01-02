@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+  <shortcut
+    android:shortcutId="mark_att"
+    android:enabled="true"
+    android:icon="@mipmap/ic_launcher_round"
+    android:shortcutShortLabel="Attendance"
+    android:shortcutLongLabel="Mark today's attendance">
+    <intent
+      android:action="android.intent.action.VIEW"
+      android:data="wisely://att"
+      android:targetPackage="com.unique.wisely"
+      android:targetClass="com.unique.wisely.MainActivity" />
+  </shortcut>
+  <shortcut
+    android:shortcutId="add_exp"
+    android:enabled="true"
+    android:icon="@mipmap/ic_launcher_round"
+    android:shortcutShortLabel="Add Expense"
+    android:shortcutLongLabel="Add a new store expense">
+    <intent
+      android:action="android.intent.action.VIEW"
+      android:data="wisely://exp"
+      android:targetPackage="com.unique.wisely"
+      android:targetClass="com.unique.wisely.MainActivity" />
+  </shortcut>
+  <shortcut
+    android:shortcutId="add_credit"
+    android:enabled="true"
+    android:icon="@mipmap/ic_launcher_round"
+    android:shortcutShortLabel="Add Credit"
+    android:shortcutLongLabel="Add employee store credit">
+    <intent
+      android:action="android.intent.action.VIEW"
+      android:data="wisely://credit"
+      android:targetPackage="com.unique.wisely"
+      android:targetClass="com.unique.wisely.MainActivity" />
+  </shortcut>
+</shortcuts>
